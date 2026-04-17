@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* (rojo) HEADER - Cabecera del documento */
+header {
+    background-color: #ff6b6b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 8px;
+
+}
+
+/* (azul) NAV - Navegación principal */
+nav {
+    background-color: #4dabf7;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+/* (verde) MAIN - Contenido principal */
+main {
+    background-color: #51cf66;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* (amarillo) ARTICLE - Artículo independiente */
+article {
+    background-color: #ffd43b;
+    color: #333;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* (morado) SECTION - Seccción tématica */
+section {
+    background-color: #9775fa;
+    color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px solid #333;
+
+}
+
+/* (anaranjado) ASIDE - Contenido relacionado secundario */
+aside {
+    background-color: #ff922b;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* (gris) FOOTER - Pie de página */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
